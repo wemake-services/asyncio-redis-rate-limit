@@ -2,6 +2,11 @@
 
 We follow [Semantic Versions](https://semver.org/).
 
+## WIP
+
+- Adds `python3.15` support
+
+
 ## Version 1.1.0
 
 ### Features
