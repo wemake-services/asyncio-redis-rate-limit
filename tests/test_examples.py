@@ -89,7 +89,7 @@ async def test_correct(limited: _LimitedCallback) -> None:
         await function()
 
 
-#: Freezing time on a client won't help, server's time is important.
+# Freezing time on a client won't help, server's time is important.
 test_correct_frozen = pytest.mark.freeze_time('2020-02-03')(test_correct)
 
 
